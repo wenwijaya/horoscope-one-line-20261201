@@ -10,6 +10,8 @@ import os
 import sys
 
 # One original horoscope line, written fresh for this entry.
+# The joke turns on contrast: the stars grant one perfect shipping day,
+# then switch sides and file a bug report — the universe as a QA engineer.
 HOROSCOPE = (
     "Today the stars align, your tests pass, and your code ships "
     "\u2014 enjoy it, because tomorrow the stars will file "
